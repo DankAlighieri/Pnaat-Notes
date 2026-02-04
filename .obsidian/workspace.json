@@ -1,0 +1,253 @@
+{
+  "main": {
+    "id": "7b646be94280d19b",
+    "type": "split",
+    "children": [
+      {
+        "id": "432d571c8ab5b19f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a1001ebc4215ec88",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Excalidraw/Drawing 2025-03-05 14.40.06.excalidraw.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Drawing 2025-03-05 14.40.06.excalidraw"
+            }
+          },
+          {
+            "id": "70502e536b0fea6b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Protocolos de comunicação.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Protocolos de comunicação"
+            }
+          },
+          {
+            "id": "8bd6d25af81cdba7",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "assets/Pasted image 20260128082913.png"
+              },
+              "icon": "lucide-image",
+              "title": "Pasted image 20260128082913"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "58263192dfa2bee7",
+    "type": "split",
+    "children": [
+      {
+        "id": "38ae5d88af8d6654",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "483adf3558983b2f",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "23dc8c128e8b7660",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "06b029a6aada23f3",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 232.00260543823242
+  },
+  "right": {
+    "id": "b34ae9fd13355ef8",
+    "type": "split",
+    "children": [
+      {
+        "id": "6519964b6e32349f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2fe28af32cfe11b4",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Protocolos de comunicação.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Protocolos de comunicação"
+            }
+          },
+          {
+            "id": "0119e745c30f4727",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Física 1/Lista 04.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Lista 04"
+            }
+          },
+          {
+            "id": "96d05ea326d3c459",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "71014972c3867b61",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Física 1/Lista 04.md"
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Lista 04"
+            }
+          },
+          {
+            "id": "a0a6b852f11ee8e8",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "command-palette:Open command palette": false,
+      "templates:Insert template": false,
+      "obsidian-git:Open Git source control": false,
+      "obsidian-excalidraw-plugin:New drawing": false
+    }
+  },
+  "active": "483adf3558983b2f",
+  "lastOpenFiles": [
+    "assets/Pasted image 20260128082913.png",
+    "assets/Pasted Image 20250305150648_154.png",
+    "Protocolos de comunicação.md",
+    "Sensores e trandutores.md",
+    "assets/Pasted image 20260204144730.png",
+    "assets",
+    "assets/Pasted image 20260204140517.png",
+    "assets/Pasted image 20260130111312.png",
+    "assets/Pasted image 20260128093333.png",
+    "Excalidraw/Drawing 2025-03-05 14.40.06.excalidraw.md",
+    "Excalidraw/Drawing 2025-01-09 20.37.43.excalidraw.md",
+    "Welcome.md",
+    "Excalidraw/Drawing 2025-02-17 07.32.44.excalidraw.md",
+    "Álgebra Linear/Assets/Pasted Image 20241210212104_979.png",
+    "Álgebra Linear/Assets/Pasted Image 20241210203640_532.png",
+    "Álgebra Linear/Assets/Pasted Image 20241210192018_539.png",
+    "Álgebra Linear/Assets/Pasted Image 20241210131455_721.png",
+    "Física 1/Lista 04.md",
+    "Física 1/Lista 03 pt 2.md",
+    "Física 1/Resolução Lista 3.md",
+    "Eletrônica Digital/Eletrônica - Circuitos.md",
+    "Excalidraw/Drawing 2024-11-30 17.30.11.excalidraw.md",
+    "AED/AED 1.md",
+    "AED/Grafos.md",
+    "AED/AED.md",
+    "Física 1/Fisica_1.md",
+    "Cálculo 2/Drawing 2024-09-22 20.18.07.excalidraw.md",
+    "Cálculo 2/Drawing 2024-09-21 20.30.59.excalidraw.md",
+    "AED/Drawing 2024-08-30 13.29.47.excalidraw.md",
+    "Cálculo 2/Drawing 2024-09-03 20.30.29.excalidraw.md",
+    "Excalidraw/Drawing 2024-10-21 22.02.57.excalidraw.md",
+    "Excalidraw/Drawing 2024-11-16 08.47.04.excalidraw.md",
+    "Excalidraw/Drawing 2024-10-24 17.56.47.excalidraw.md",
+    "Excalidraw/Drawing 2024-10-24 06.25.00.excalidraw.md",
+    "Eletrônica Digital/Álgebra booleana.md",
+    "Cálculo 2/Drawing 2024-08-25 12.53.13.excalidraw.md",
+    "Álgebra Linear/Assets",
+    "Assets",
+    "Cálculo 2/Assets",
+    "AED/Assets",
+    "Física 1/Assets",
+    "Eletrônica Digital/Assets",
+    "Eletrônica Digital",
+    "Álgebra Linear",
+    "Cálculo 2"
+  ]
+}
