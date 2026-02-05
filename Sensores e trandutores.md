@@ -1,11 +1,11 @@
 
 ## Transdutores
 
-Transdutores são comumente conhecidos como sensores. Capazes de captar informações do mundo físico e convertê-las para informações digitais, através de sinais elétricos, frequentemente sendo níveis de tensão.  O ESP32 acaba não sendo um bom MCU para projetos que necessitam de muitos sensores onde é preciso utilizar canais ADC, pois, apesar de ter uma quantidade boa de *bits* de resolução (12 bits -> 4096 steps), ao habilitar o seu módulo de WiFi, apenas o canal ADC1 é utilizável. Além disso, a sua curva de tensão não é completamente linear, como pode ser visto no gráfico abaixo, causando imprecisão nos extremos da tensão.
+Transdutores são comumente conhecidos como sensores. Capazes de captar informações do mundo físico e convertê-las para informações digitais, através de sinais elétricos, frequentemente sendo níveis de tensão.  O ESP32 acaba não sendo um bom MCU para projetos que necessitam de muitos sensores onde é preciso utilizar canais ADC, pois, apesar de ter uma quantidade boa de *bits* de resolução (12 bits -> 4096 steps), ao habilitar o seu módulo de WiFi, apenas o canal ADC1 é utilizável. Além disso, a sua curva de tensão não é completamente linear, como pode ser visto no gráfico abaixo, causando imprecisão nos extremos da tensão. Além, disso ele possui um noise elétrico razoável, acarretando em ainda mais imprecisão.
 
 ![[Pasted image 20260205100552.png | center]]
 
-
+![[Pasted image 20260205100859.png]]
 
 ### NTC (Termistor)
 Negative temperature coefficient é um tipo especial de resistor que possui uma resistência variável com depedência exclusiva da temperatura(Quanto mais quente, menor a resistência), servindo como um ótimo termômetro.
