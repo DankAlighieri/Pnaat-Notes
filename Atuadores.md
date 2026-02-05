@@ -1,0 +1,1 @@
+Atuadores são os componentes que se comunicam fisicamente com o mundo real. Diferente dos sensroes que captam os sinais físicos, os atuadores atuam no mundo, como um LED, emitindo uma luz, um servo atuando como um braço mecânico, um motor, etc.

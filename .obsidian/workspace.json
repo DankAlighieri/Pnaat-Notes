@@ -8,45 +8,20 @@
         "type": "tabs",
         "children": [
           {
-            "id": "a1001ebc4215ec88",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Excalidraw/Drawing 2025-03-05 14.40.06.excalidraw.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "Drawing 2025-03-05 14.40.06.excalidraw"
-            }
-          },
-          {
             "id": "70502e536b0fea6b",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Protocolos de comunicação.md",
+                "file": "Atuadores.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Protocolos de comunicação"
-            }
-          },
-          {
-            "id": "8bd6d25af81cdba7",
-            "type": "leaf",
-            "state": {
-              "type": "image",
-              "state": {
-                "file": "assets/Pasted image 20260128082913.png"
-              },
-              "icon": "lucide-image",
-              "title": "Pasted image 20260128082913"
+              "title": "Atuadores"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -186,8 +161,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -202,12 +176,14 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "483adf3558983b2f",
+  "active": "70502e536b0fea6b",
   "lastOpenFiles": [
+    "Protocolos de comunicação.md",
+    "Atuadores.md",
+    "Sensores e trandutores.md",
+    "assets/Pasted image 20260205100552.png",
     "assets/Pasted image 20260128082913.png",
     "assets/Pasted Image 20250305150648_154.png",
-    "Protocolos de comunicação.md",
-    "Sensores e trandutores.md",
     "assets/Pasted image 20260204144730.png",
     "assets",
     "assets/Pasted image 20260204140517.png",
@@ -220,7 +196,6 @@
     "Álgebra Linear/Assets/Pasted Image 20241210212104_979.png",
     "Álgebra Linear/Assets/Pasted Image 20241210203640_532.png",
     "Álgebra Linear/Assets/Pasted Image 20241210192018_539.png",
-    "Álgebra Linear/Assets/Pasted Image 20241210131455_721.png",
     "Física 1/Lista 04.md",
     "Física 1/Lista 03 pt 2.md",
     "Física 1/Resolução Lista 3.md",
@@ -239,7 +214,6 @@
     "Excalidraw/Drawing 2024-10-24 17.56.47.excalidraw.md",
     "Excalidraw/Drawing 2024-10-24 06.25.00.excalidraw.md",
     "Eletrônica Digital/Álgebra booleana.md",
-    "Cálculo 2/Drawing 2024-08-25 12.53.13.excalidraw.md",
     "Álgebra Linear/Assets",
     "Assets",
     "Cálculo 2/Assets",
